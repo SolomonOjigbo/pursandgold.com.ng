@@ -46,6 +46,12 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             <p className="mt-4 max-w-xl text-paper/70">{product.audience}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button href={`/contact?interest=${encodeURIComponent(product.name)}`}>Request a demo</Button>
+              {product.websiteUrl ? (
+                <Button href={product.websiteUrl} variant="outline" external>
+                  Visit Website
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </Button>
+              ) : null}
               {product.demoUrl ? (
                 <Button href={product.demoUrl} variant="outline" external>
                   See the live demo
