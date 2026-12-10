@@ -24,6 +24,8 @@ export type Product = {
   logo?: { light: string; dark: string; width: number; height: number; plateOnDark?: boolean };
   /** A demo anyone can open. Only set this where the deployment is ready for cold visitors. */
   demoUrl?: string;
+  /** Official public product marketing website. */
+  websiteUrl?: string;
 };
 
 export const products: Product[] = [
@@ -58,6 +60,7 @@ export const products: Product[] = [
   },
   {
     slug: "pursberry",
+    websiteUrl: "https://pursberry.com",
     name: "Pursberry",
     category: "Wholesale and retail shops",
     status: "Early access",
@@ -89,6 +92,7 @@ export const products: Product[] = [
   },
   {
     slug: "veritory",
+    websiteUrl: "https://www.veritory.com.ng",
     name: "Veritory",
     category: "Pharmaceutical and FMCG companies",
     status: "Pilot programme",
@@ -119,6 +123,7 @@ export const products: Product[] = [
   },
   {
     slug: "pursedu-erp",
+    websiteUrl: "https://pursedu.com.ng",
     name: "PursEdu ERP",
     category: "Schools",
     status: "Available now",
@@ -156,6 +161,7 @@ export const products: Product[] = [
   },
   {
     slug: "tenaville",
+    websiteUrl: "https://tenaville.com.ng",
     name: "Tenaville",
     category: "Property managers and landlords",
     status: "In design",
